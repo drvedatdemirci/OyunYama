@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OyunYama</string>
+    <string name="app_tagline">Oyun Dil Dosyası Çeviri ve Yama Aracı</string>
+    <string name="nav_translate">Çeviri</string>
+    <string name="nav_glossary">Sözlük</string>
+    <string name="nav_settings">Ayarlar</string>
+</resources>

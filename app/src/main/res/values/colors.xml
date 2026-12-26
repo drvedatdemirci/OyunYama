@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_base">#0E1218</color>
+    <color name="bg_surface">#161C26</color>
+    <color name="bg_surface_alt">#1E2633</color>
+    <color name="stroke_subtle">#293548</color>
+
+    <color name="accent_primary">#2DD4BF</color>
+    <color name="accent_primary_dark">#14B8A6</color>
+    <color name="accent_on_primary">#06201D</color>
+    <color name="accent_container">#123432</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="status_done">#34D399</color>
+    <color name="status_done_bg">#123127</color>
+    <color name="status_edited">#60A5FA</color>
+    <color name="status_edited_bg">#162742</color>
+    <color name="status_pending">#94A3B8</color>
+    <color name="status_pending_bg">#1E2633</color>
+    <color name="status_error">#F87171</color>
+    <color name="status_error_bg">#381B1F</color>
+    <color name="tag_amber">#FBBF24</color>
+    <color name="tag_amber_bg">#342A13</color>
+</resources>
